@@ -1,0 +1,7 @@
+My GitHub Learning Journey
+
+Lesson 1: Introduction to GitHub
+Lesson 2: Creating a Repository
+Lesson 3: Uploading Files
+
+I am learning GitHub for Data Analytics.
